@@ -1,6 +1,12 @@
 <div align="center">
 
+<a href="https://taizhenc.github.io/">
+  <img src="./assets/brooklyn.png" width="100%" alt="Pixel-art sunset over the Manhattan skyline and Brooklyn Bridge" />
+</a>
+
 # Taizhen Cheung
+
+**Software Engineer · Brooklyn, NY**
 
 <p>
   <a href="https://taizhenc.github.io/">
@@ -17,12 +23,6 @@
   </a>
 </p>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;pause=900&amp;color=00E436&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Building+reliable+AI+evaluation+systems;Labbing+retrieval+%26+RAG+pipelines;Shipping+full-stack+products;Turning+coffee+into+tests..." alt="Animated introduction" />
-</a>
-
-<br />
-
 <img src="./origin_3341818_2020375.gif" width="300" alt="Taizhen's original animated desk companion" />
 
 <br />
@@ -33,17 +33,31 @@
 
 ---
 
-## About me
+## `> PLAYER_ONE`
 
-I'm a software engineer in New York City building **AI evaluation systems**, **retrieval pipelines**, and **full-stack products** with Python and TypeScript.
+I build full-stack apps and test how well AI systems retrieve information and make predictions. I’m pursuing a **B.A. in Computer Science and Mathematics** at Hunter College, CUNY, with graduation expected in **May 2027**.
 
-- 🎓 Computer Science and Mathematics at Hunter College — graduating May 2027
-- 🔭 Currently building Onward and stress-testing RAG pipelines
-- 🎮 Outside of code: Street Fighter 6, Sagat main, Master rank
+Outside of code, I play Street Fighter 6 at Master rank. I main Sagat.
 
-I care about evaluation that tells the truth, retrieval that can be inspected, and software that survives outside the demo.
+## `> SELECT_PROJECT`
 
-## Tech stack
+| Project | What I built |
+| :--- | :--- |
+| [Onward](https://onwardapp.me/) | An app that streams seven-part stories drawn from 50 life episodes. I compared keyword search plus LLM reranking with vector search on 104 synthetic cases. Top-1 accuracy reached **96.0% across 202 matchable trials**. |
+| [When Directional Accuracy Lies](https://github.com/taizhenC/when-directional-accuracy-lies) | A walk-forward benchmark for stock forecasts with 55 CPU tests. Even at 80% directional accuracy, the model didn’t consistently beat always predicting a rise. [Read my preprint](https://arxiv.org/abs/2607.12248). |
+| [resufill](https://github.com/taizhenC/resufill) | A CLI and web app that check resume claims against career records, flag missing qualifications, and test exported PDFs for missing text. |
+| [xiaofinance](https://github.com/taizhenC/xiaofinance) | A dashboard for 24 hours of Xiaohongshu investment discussions. I grouped reposts with SimHash and verified quotes in generated summaries against the original posts. |
+
+## `> EXPERIENCE_LOG`
+
+- **Handshake** · AI Trainer, Software Engineering & Image Processing · Nov 2025 – Aug 2026<br />
+  I reviewed multi-turn coding answers and used Python to flag labeling errors in multimodal training data.
+- **TIER Lab, Hunter College** · Research Intern · Jun – Sep 2025<br />
+  I benchmarked 1,000+ prompts across Gemini 2.0 Flash, DeepSeek R1, and GPT-4o and designed bias audits for human-robot interactions.
+- **Capital One** · First-Gen Focus Fellow · Oct – Dec 2024<br />
+  I studied system design, Agile development, and the software development lifecycle with Capital One engineers.
+
+## `> TECH_STACK`
 
 <p align="center">
   <strong>Languages</strong>
@@ -57,7 +71,7 @@ I care about evaluation that tells the truth, retrieval that can be inspected, a
   <strong>Frontend</strong>
   <br />
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,vite,materialui&amp;perline=4" alt="React, Next.js, Vite, and Material UI" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,preact,vite&amp;perline=4" alt="React, Next.js, Preact, and Vite" />
   </a>
 </p>
 
@@ -73,9 +87,11 @@ I care about evaluation that tells the truth, retrieval that can be inspected, a
   <strong>Machine learning &amp; tools</strong>
   <br />
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=pytorch,docker,git,github,linux,latex,vercel&amp;perline=7" alt="PyTorch, Docker, Git, GitHub, Linux, LaTeX, and Vercel" />
+    <img src="https://skillicons.dev/icons?i=pytorch,docker,git,githubactions,aws,gcp,cloudflare&amp;perline=7" alt="PyTorch, Docker, Git, GitHub Actions, AWS, GCP, and Cloudflare" />
   </a>
 </p>
+
+**Data and evaluation** · SQL, pandas, NumPy, pgvector, TimesFM, LoRA, pytest, Playwright
 
 ## `> RANDOM_ENCOUNTER`
 
@@ -87,8 +103,6 @@ I care about evaluation that tells the truth, retrieval that can be inspected, a
 
 <p align="center">
   <img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=taizhenC&amp;theme=tokyonight" alt="Taizhen's GitHub contribution overview" />
-  <br />
-  <img width="60%" src="https://github-readme-streak-stats.herokuapp.com/?user=taizhenC&amp;theme=tokyonight&amp;hide_border=true" alt="Taizhen's GitHub contribution streak" />
 </p>
 
 ---
