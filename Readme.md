@@ -35,9 +35,7 @@
 
 ## `> PLAYER_ONE`
 
-I build full-stack apps and test how well AI systems retrieve information and make predictions. I’m pursuing a **B.A. in Computer Science and Mathematics** at Hunter College, CUNY, with graduation expected in **May 2027**.
-
-Outside of code, I play Street Fighter 6 at Master rank. I main Sagat.
+I build full-stack apps and test how well AI systems retrieve information and make predictions. I’m pursuing a **B.A. in Computer Science and Mathematics** at Hunter College, CUNY.
 
 ## `> SELECT_PROJECT`
 
